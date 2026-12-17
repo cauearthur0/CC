@@ -1,6 +1,6 @@
 {
   "city": "porto-alegre",
-  "generated_at": "2026-12-15T06:48:27.908Z",
+  "generated_at": "2026-12-17T15:59:49.051Z",
   "events": [
     {
       "id": "0201170048de",
@@ -454,6 +454,31 @@
     },
     {
       "image": null,
+      "id": "75d72a7937d5",
+      "title": "Estação Postal do Noel",
+      "description": "Espetáculo de Natal com luzes, histórias e personagens que dão vida às cartas para o Papai Noel. Entrada gratuita.",
+      "category": "festa",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-19",
+      "schedule": "Show ao vivo sábado 19/12 às 20h30; espetáculos visuais de domingo a sexta",
+      "venue": "BarraShoppingSul – Portaria C",
+      "address": null,
+      "neighborhood": "Cristal",
+      "setting": "indoor",
+      "organizer": "BarraShoppingSul",
+      "price": "Gratuito",
+      "is_free": true,
+      "age_min": null,
+      "age_max": null,
+      "age_estimated": true,
+      "url": "https://www.barrashoppingsul.com.br/estacao-postal-noel/",
+      "source": "BarraShoppingSul",
+      "first_seen": "2026-11-05",
+      "lat": -30.08951,
+      "lng": -51.23948
+    },
+    {
+      "image": null,
       "id": "e0b80fa0cd9f",
       "title": "Café da Manhã com Papai Noel",
       "description": "Café da manhã com o Papai Noel, oficinas lúdicas para a criançada na HotZone e cartão de R$ 100 para brincar no parque.",
@@ -474,31 +499,6 @@
       "url": "https://www.barrashoppingsul.com.br/eventos/",
       "source": "BarraShoppingSul",
       "first_seen": "2026-11-12",
-      "lat": -30.08951,
-      "lng": -51.23948
-    },
-    {
-      "image": null,
-      "id": "75d72a7937d5",
-      "title": "Estação Postal do Noel – Show ao Vivo",
-      "description": "Espetáculo gratuito com luzes, histórias e personagens que dá vida às cartas de Natal enviadas ao Papai Noel.",
-      "category": "teatro",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "schedule": "Sábado, 20h30",
-      "venue": "Portaria C – BarraShoppingSul",
-      "address": null,
-      "neighborhood": "Cristal",
-      "setting": "indoor",
-      "organizer": "BarraShoppingSul",
-      "price": "Gratuito",
-      "is_free": true,
-      "age_min": null,
-      "age_max": 12,
-      "age_estimated": true,
-      "url": "https://www.barrashoppingsul.com.br/estacao-postal-noel/",
-      "source": "BarraShoppingSul",
-      "first_seen": "2026-11-05",
       "lat": -30.08951,
       "lng": -51.23948
     },
@@ -829,28 +829,28 @@
     },
     {
       "image": "https://images.sympla.com.br/6b1032f452631-lg.jpg",
+      "lat": -30.03438,
+      "lng": -51.17581,
       "id": "c0f9cbdd57a9",
       "title": "Espetáculo Baile das Letrinhas | Porto Verão Alegre 2027",
-      "description": "Espetáculo infantil do festival Porto Verão Alegre com brincadeiras e músicas em torno das letrinhas, para curtir em família.",
-      "category": "teatro",
+      "description": "Espetáculo musical e brincante que transforma letras em festa, convidando as crianças a cantar e dançar.",
+      "category": "musica",
       "start_date": "2027-01-09",
       "end_date": "2027-01-09",
-      "schedule": "Sábado, das 15h às 17h",
+      "schedule": "15h às 17h",
       "venue": "Instituto Ling",
       "address": null,
       "neighborhood": "Moinhos de Vento",
       "setting": "indoor",
-      "organizer": "Porto Verão Alegre 2027",
+      "organizer": "Porto Verão Alegre",
       "price": "Até R$ 60",
       "is_free": false,
-      "age_min": 2,
+      "age_min": 3,
       "age_max": 8,
       "age_estimated": true,
       "url": "https://www.sympla.com.br/evento/espetaculo-baile-das-letrinhas-porto-verao-alegre-2027/3672497",
       "source": "Instituto Ling",
-      "first_seen": "2026-12-07",
-      "lat": -30.03438,
-      "lng": -51.17581
+      "first_seen": "2026-12-07"
     },
     {
       "id": "0aa9de0fe87c",
@@ -876,6 +876,56 @@
       "image": null,
       "lat": -30.04372,
       "lng": -51.20799
+    },
+    {
+      "id": "777b8261b33e",
+      "title": "Vida – Teatro de Sombras para Bebês — Porto Verão Alegre 2027",
+      "description": "Espetáculo de teatro de sombras criado especialmente para bebês de 0 a 3 anos e suas famílias, com imagens e luzes suaves pensadas para os pequenos.",
+      "category": "teatro",
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-13",
+      "schedule": "Segunda e terça, horários na página do evento",
+      "venue": "Teatro Carlos Carvalho — Casa de Cultura Mario Quintana",
+      "address": "Rua dos Andradas, 736",
+      "neighborhood": "Centro Histórico",
+      "setting": "indoor",
+      "organizer": "Porto Verão Alegre",
+      "price": "A partir de R$ 25",
+      "is_free": false,
+      "age_min": null,
+      "age_max": 3,
+      "age_estimated": false,
+      "url": "https://portoveraoalegre.com.br/event/n/vida-teatro-de-sombras-para-bebes-b99f1b",
+      "source": "Porto Verão Alegre",
+      "first_seen": "2026-12-17",
+      "image": "https://cdn.tri.rs/15248/4824_0.jpg",
+      "lat": -30.03109,
+      "lng": -51.23448
+    },
+    {
+      "id": "c4f0b8e32b18",
+      "title": "Bonecos de Pau — Porto Verão Alegre 2027",
+      "description": "Espetáculo de teatro de bonecos da Mostra de Teatro Infantil do festival Porto Verão Alegre. As crianças acompanham uma história encenada com bonecos no palco do teatro.",
+      "category": "teatro",
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-15",
+      "schedule": "Quinta e sexta, horário a confirmar",
+      "venue": "Teatro Carlos Carvalho — Casa de Cultura Mario Quintana",
+      "address": "Rua dos Andradas, 736",
+      "neighborhood": "Centro Histórico",
+      "setting": "indoor",
+      "organizer": "Porto Verão Alegre",
+      "price": "A partir de R$ 25",
+      "is_free": false,
+      "age_min": 4,
+      "age_max": 10,
+      "age_estimated": true,
+      "url": "https://tri.rs/event/n/bonecos-de-pau-a63e9f",
+      "source": "Porto Verão Alegre",
+      "first_seen": "2026-12-17",
+      "image": "https://cdn.tri.rs/14872/4712_0.jpg",
+      "lat": -30.03109,
+      "lng": -51.23448
     },
     {
       "id": "ca6369cd0a00",
@@ -1026,51 +1076,76 @@
       "image": "https://cdn.tri.rs/15727/logo-porto-verao-alegre.png",
       "lat": -30.03109,
       "lng": -51.23448
+    },
+    {
+      "id": "d3bd34face10",
+      "title": "O Urso com Música na Barriga — Porto Verão Alegre 2027",
+      "description": "Espetáculo infantil sobre um ursinho que se expressa pelos sons melodiosos da própria barriga. As crianças acompanham a história com música e humor no teatro.",
+      "category": "teatro",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-31",
+      "schedule": "Sábado e domingo",
+      "venue": "Teatro Carlos Carvalho — Casa de Cultura Mario Quintana",
+      "address": "Rua dos Andradas, 736",
+      "neighborhood": "Centro Histórico",
+      "setting": "indoor",
+      "organizer": "Porto Verão Alegre",
+      "price": "A partir de R$ 25",
+      "is_free": false,
+      "age_min": 3,
+      "age_max": 10,
+      "age_estimated": true,
+      "url": "https://portoveraoalegre.com.br/",
+      "source": "Porto Verão Alegre",
+      "first_seen": "2026-12-17",
+      "image": "https://cdn.tri.rs/15727/logo-porto-verao-alegre.png",
+      "lat": -30.03109,
+      "lng": -51.23448
     }
   ],
   "suggestions": [
     {
       "age_min": 0,
       "age_max": 3,
-      "title": "Natal musical com bebês",
-      "text": "Que tal encantar os pequenos com o coral ao ar livre no Parque Harmonia e depois aproveitar o clima natalino no Viva Open Mall?",
-      "tagline": "Musiquinha e magia para os pequenos!",
+      "title": "Natal mágico no shopping",
+      "text": "Que tal levar o bebê para conhecer a Magia do Natal e a Expo Castelo Rá-Tim-Bum, tudo no mesmo shopping? Um passeio tranquilo, no ar-condicionado e cheio de encanto!",
+      "tagline": "Natal e nostalgia no mesmo passeio!",
       "event_ids": [
-        "d20826389922",
-        "0c2b6e8fb5e3"
+        "acab2afa38f0",
+        "6ba3565b2414"
       ]
     },
     {
       "age_min": 4,
       "age_max": 6,
-      "title": "Castelo e magia natalina",
-      "text": "Que tal visitar a Expo Castelo Rá-Tim-Bum e ainda curtir a Magia do Natal no mesmo shopping? Um dia inteirinho de encanto!",
-      "tagline": "Castelo mágico + Natal = diversão garantida!",
+      "title": "Sábado de ciência divertida",
+      "text": "Que tal um dia de cientista no Museu da PUCRS, com exposição de clima e o divertido Show de Eletroestática? Perfeito para os pequenos curiosos!",
+      "tagline": "Ciência que dá choque de alegria!",
       "event_ids": [
-        "6ba3565b2414",
-        "acab2afa38f0"
+        "dab7fbf06dbe",
+        "be5cd75ffec6"
       ]
     },
     {
       "age_min": 7,
       "age_max": 9,
-      "title": "Aventura científica no museu",
-      "text": "Que tal um passeio cheio de descobertas no Museu da PUCRS, combinando a exposição Marcas da Evolução com o eletrizante Show de Eletroestática?",
-      "tagline": "Ciência que dá choque de alegria!",
+      "title": "Natal alegre ao ar livre",
+      "text": "Que tal começar com oficinas circenses no Cais Embarcadero e terminar o dia curtindo as luzes do Porto Alegre Encantada no Parque Harmonia?",
+      "tagline": "Luzes, circo e muito encanto!",
       "event_ids": [
-        "da9d1efb5412",
-        "be5cd75ffec6"
+        "bd4ec429240b",
+        "4448a3363542"
       ]
     },
     {
       "age_min": 10,
       "age_max": 12,
-      "title": "Expedição pelo tempo e clima",
-      "text": "Que tal explorar os mistérios da arqueologia e ainda refletir sobre o futuro do planeta na exposição de Mudanças Climáticas, tudo no Museu da PUCRS?",
-      "tagline": "Passado e futuro em um só passeio!",
+      "title": "Mistérios da ciência",
+      "text": "Que tal explorar as exposições Marcas da Evolução e Arqueologia no Museu de Ciências da PUCRS? Uma viagem no tempo perfeita para pré-adolescentes curiosos!",
+      "tagline": "Descobertas que viram aventura!",
       "event_ids": [
-        "5fa77d807e53",
-        "dab7fbf06dbe"
+        "da9d1efb5412",
+        "5fa77d807e53"
       ]
     }
   ]
